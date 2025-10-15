@@ -1,0 +1,519 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Blue-400: hsl(180, 66%, 49%);
+    --Purple-950: hsl(257, 27%, 26%);
+    --Red-400: hsl(0, 87%, 67%);
+    --Gray-400: hsl(0, 0%, 75%);
+    --Gray-500: hsl(257, 7%, 63%);
+    --Gray-900: hsl(255, 11%, 22%);
+    --Gray-950: hsl(260, 8%, 14%);
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+    /* background: var(--Gray-400); */
+}
+
+
+
+section{
+    width: 1150px;
+    margin: 0 auto;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 0;
+}
+
+.btn-con{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+nav button{
+    border: none;
+    background: transparent;
+    color: var(--Gray-500);
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn1{
+    background: var(--Blue-400);
+    padding: 5px 14px;
+    border-radius: 1rem;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+
+}
+
+.nav-links-con{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.links{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.icon-menu{
+    display: none;
+}
+
+.desk{
+    display: none;
+}
+
+a{
+    color: var(--Gray-500);
+    font-weight: 500;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+a:hover{
+    color: var(--Gray-950);
+    cursor: pointer;
+}
+
+.hero-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding-bottom: 3rem;
+}
+
+.hero-section h1{
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--Gray-950);
+    margin-bottom: 5px;
+}
+
+p{
+    color: var(--Gray-500);
+}
+
+.left button{
+    margin-top: 1rem;
+}
+
+.form-con{
+    background: hsl(257, 7%, 63%, .1);
+}
+
+
+
+form{
+    width: 100%;
+    padding: 2rem 2.5rem;
+    border-radius: 5px;
+    display: flex;
+    align-items: start;
+    background-image:url('/images/bg-shorten-desktop.svg') ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: var(--Purple-950);    
+    gap: 1rem;
+    margin: 10px 0 0;
+
+}
+
+.input{
+    width: 90%;
+}
+
+input{
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 10px ;
+    border-radius: 5px;
+    background: white;
+    font-size: 1rem;
+    color: var(--Gray-500);
+}
+
+input::placeholder{
+    color: var(--Gray-500);
+    font-size: 1rem;
+}
+
+.error-message{
+    color: var(--Red-400);
+    font-size: 15px;
+}
+
+input::placeholder .error{
+    color: var(--Red-400);
+}
+
+.error{
+    border: 2px solid var(--Red-400);
+}
+
+form button{
+    width: 10%;
+    background: var(--Blue-400);
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.result{
+    /* position: relative; */
+}
+
+.result-con{
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* position: relative; */
+    padding: 1rem;
+    border-radius: 5px;
+    margin: 16px 0 0;
+}
+
+.result-con p{
+    color: var(--Gray-950);
+    font-weight: 500;
+}
+
+.short-copy-con{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.short-copy-con a{
+    color: var(--Blue-400);
+}
+
+.short-copy-con button{
+    background: var(--Blue-400);
+    color: white;
+    border: none;
+    padding:5px 10px ;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+
+.statistics-section{
+    background: hsl(257, 7%, 63%, .1);
+    color: var(--Gray-950);
+    padding: 8rem 0 5rem;
+}
+
+.statistics-section h2{
+    text-align: center;
+}
+
+.statistics-section .para{
+    text-align: center;
+    width: 420px;
+    margin: 10px auto;
+}
+
+.card-con{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+.card{
+    width: 350px;
+    background: white;
+    border-radius: 5px;
+    padding: 1rem;
+    position: relative;
+    overflow: visible;
+}
+
+.detailed{
+    margin-top: 4rem;
+}
+
+.customizable{
+    margin-top: 8rem;
+}
+
+.card-img{
+    background: var(--Purple-950);
+    width: 60px;   
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: -30px;
+}
+
+.card h4{
+    margin-top: 1.8rem;
+}
+
+.card p{
+    margin-top: 1rem;
+}
+
+.card-img img{
+    width: 30px;
+}
+
+.boost-section{
+    background-image:url('/images/bg-boost-desktop.svg') ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 4rem 0 ;
+    text-align: center;
+    background-color: var(--Purple-950);
+}
+
+.boost-section h2{
+    color: white;
+    margin-bottom: 10px;
+}
+
+footer{
+    background: var(--Gray-950);
+    padding: 3rem 0;
+}
+
+.footer-con{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.footer-con .footer-logo img{
+    filter: brightness(0) invert(1);
+}
+
+.footer-con a{
+    display: block;
+}
+
+.footer-con a:hover{
+    color: var(--Blue-400);
+}
+
+.footer-con h4{
+    margin-bottom: 1rem;
+}
+
+.footer-con h4{
+    color: white;
+}
+
+.social-icon{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+}
+
+.social-icon img:hover{
+    background: var(--Blue-400);
+    border-radius: 5px;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+@media (max-width:765px) {
+    section{
+        width: 100%;
+    }
+
+    nav{
+        padding: 1rem;
+    }
+
+    .btn-con{
+        position: fixed;
+        flex-direction: column;
+        top: 0;
+        right: -100%;
+        min-height: 60vh;
+        width: 90%;
+        background: var(--Purple-950);
+        margin:  70px auto;
+        border-radius: 10px;
+        padding:3rem 1rem;
+        /* justify-content: center; */
+        align-items: center;
+        transition: all 1s ease;   
+    }
+
+    .btn-con.active{
+        right: 0;
+        left: 0;
+    }
+
+    .btn-con button{
+        font-size: 20px;
+        width: 100%;
+        padding:1rem 0 ;
+    }
+
+    .icon-menu{
+        display: inline-block;
+    }
+
+    .btn-con .links{
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+    .btn-con .links  a{
+        font-size:20px;
+        color: white;
+        padding: 1rem 0;
+        width: 100%;
+        /* border: 2px solid red; */
+    }
+
+    .border{
+        border-bottom: .1px solid var(--Gray-400);
+        
+    }
+
+    .mob{
+        display: flex;
+    }
+
+    .hero-section{
+        flex-direction: column-reverse;
+    }
+
+    .hero-section h1{
+        text-align: center;
+        font-size: 2.3rem;
+    }
+
+    .hero-section p{
+        text-align: center;
+    }
+
+    .left{
+        padding: 1rem;
+        text-align: center;
+    }
+
+    .right img{
+        width: 100%;
+    }
+
+    .form-con{
+        padding: 1rem;
+    }
+
+    form{
+        flex-direction: column;
+        padding: 2rem 1rem;
+        background-image: url('/images/bg-shorten-mobile.svg');
+    }
+
+    .input{
+        width: 100%;
+    }
+
+    form button{
+        width: 100%;
+    }
+
+    .result-con{
+        flex-direction: column;
+        align-items: start;
+        gap: 1rem;
+    }
+
+    .short-copy-con{
+        flex-direction: column;
+        width: 100%;
+        border-top: 1px solid var(--Gray-400);
+        align-items: start;
+    }
+
+    .short-copy-con a{
+        padding-top: 1rem;
+    }
+
+    .short-copy-con button{
+        width: 100%;
+        padding-top: 10px ;
+        padding-bottom: 10px ;
+    }
+
+    .statistics-section {
+        padding:8rem 1rem ;
+    }
+
+    .card-con{
+        flex-direction: column;
+    }
+
+    .card{
+        width: 100%;
+        text-align: center;
+    }
+
+    .card-img{
+        margin: 0 auto;
+        right: 50%;
+        transform: translateX(50%);
+    }
+
+    .detailed,.customizable{
+        margin-top: 3rem;
+    }
+
+    .boost-section{
+        background-image:url('/images/bg-boost-mobile.svg') ;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .footer-con{
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        text-align: center;
+    }
+}
